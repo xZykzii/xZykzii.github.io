@@ -1,0 +1,10 @@
+# robots.txt del dominio xzykzii.github.io
+#
+# Este es el único robots.txt que leen los rastreadores: solo miran la raíz del
+# dominio, nunca los subdirectorios. El que vive en /autonomo-simple/ existe por
+# comodidad, pero Google no lo abre jamás, así que el Sitemap se declara aquí.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://xzykzii.github.io/autonomo-simple/sitemap.xml
